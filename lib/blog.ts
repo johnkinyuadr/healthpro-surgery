@@ -1,4 +1,5 @@
 import type { Post } from "./posts/types";
+import kenyaMalawi from "./posts/kenya-and-malawi-surgery";
 import weightLossOptions from "./posts/weight-loss-options";
 import mensHealth from "./posts/mens-health-why-men-wait";
 import theCostOfWaiting from "./posts/the-cost-of-waiting";
@@ -22,6 +23,7 @@ export type { Post };
 
 // Order shown on the blog page (newest / featured first).
 export const POSTS: Post[] = [
+  kenyaMalawi,
   weightLossOptions,
   mensHealth,
   diabetesAndYourFeet,
