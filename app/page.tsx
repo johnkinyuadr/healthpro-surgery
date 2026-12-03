@@ -4,7 +4,7 @@ import Link from "next/link";
 import InsurerPanel from "@/components/InsurerPanel";
 import KiswahiliSummary from "@/components/KiswahiliSummary";
 import { PATIENT_GUIDES } from "@/lib/guides";
-import { CLINIC_HOURS, FACS_PROFILE, INSURANCE } from "@/lib/site";
+import { CLINIC_HOURS, FACS_PROFILE, GOOGLE_RATING, INSURANCE } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -170,6 +170,19 @@ export default function HomePage() {
                 Online second opinion
               </Link>
             </div>
+            <ul className="trustRow" aria-label="Why patients choose HealthPro">
+              <li>
+                <a href={GOOGLE_RATING.url} target="_blank" rel="noreferrer" className="trustRating">
+                  <span className="trustStars" aria-hidden="true">★★★★★</span>
+                  <b>{GOOGLE_RATING.rating}</b> on Google · {GOOGLE_RATING.count} reviews
+                </a>
+              </li>
+              <li>
+                <a href="#insurance">All Kenyan medical insurers accepted</a>
+              </li>
+              <li>Fees confirmed with you before any treatment</li>
+              <li>WhatsApp messages answered the same working day</li>
+            </ul>
             <div className="chips">
               <span className="chip">MBChB</span>
               <span className="chip">FCS(ECSA) General Surgery</span>
