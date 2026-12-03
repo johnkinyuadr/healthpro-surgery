@@ -946,3 +946,22 @@ select.input { appearance: none; background-image: linear-gradient(45deg, transp
   }
 }
 @media print { .chatBubble, .chatPanel { display: none; } }
+
+/* Homepage trust signals */
+.trustRow {
+  list-style: none; margin: 14px 0 4px; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px;
+  font-size: 14px; color: var(--muted);
+}
+.trustRow li { position: relative; padding-left: 22px; line-height: 1.4; }
+.trustRow li::before {
+  content: "✓"; position: absolute; left: 0; top: 0; color: var(--teal); font-weight: 700;
+}
+.trustRow li:first-child { padding-left: 0; }
+.trustRow li:first-child::before { content: none; }
+.trustRow a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+.trustRow a:hover { color: var(--teal); }
+.trustRating { text-decoration: none !important; color: var(--navy) !important; }
+.trustRating b { font-weight: 700; }
+.trustStars { color: #f4b400; letter-spacing: 1px; margin-right: 6px; }
+@media (max-width: 560px) { .trustRow { grid-template-columns: 1fr; } }

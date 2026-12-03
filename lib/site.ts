@@ -76,5 +76,12 @@ export const FACS_PROFILE = "https://www.facs.org/profile/62925347/";
 export const PROFILE_URLS = PROFILES.map((p) => p.href);
 
 // Google review link (from the Google Business Profile). /review on the site redirects here.
+// Google Business Profile rating. Update these figures as reviews come in.
+export const GOOGLE_RATING = {
+  rating: "5.0",
+  count: 8,
+  url: "https://www.google.com/maps/place/?q=place_id:ChIJx11JvhYTQBgRJIRzRmV7UIk",
+};
+
 export const GOOGLE_REVIEW_LINK = "https://g.page/r/CSSEc0Zle1CJEBM/review";
 export const REVIEW_SHORT_LINK = `${SITE_URL}/review`;
