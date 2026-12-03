@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import EnquiryTracking from "@/components/EnquiryTracking";
 import MobileActionBar from "@/components/MobileActionBar";
+import ChatWidget from "@/components/ChatWidget";
 import ScrollReveal from "@/components/ScrollReveal";
 import { PROFILE_URLS } from "@/lib/site";
 
@@ -158,6 +159,7 @@ export default function RootLayout({
         <EnquiryTracking />
         <ScrollReveal />
         <MobileActionBar />
+        <ChatWidget />
       </body>
     </html>
   );

@@ -72,6 +72,19 @@ const sections: { h: string; body: React.ReactNode }[] = [
     ),
   },
   {
+    h: "Website assistant (AI chat)",
+    body: (
+      <p>
+        The &ldquo;Ask HealthPro&rdquo; chat on this website is an automated AI assistant that gives
+        general information about our services and how to reach us. It does not give medical advice.
+        Messages you type are sent to our AI provider, Anthropic, to generate a reply. We do not save
+        chat conversations, and the conversation is cleared when you close or leave the page. Please
+        do not enter your name, identification or insurance numbers, or personal medical details in
+        the chat; contact us directly instead.
+      </p>
+    ),
+  },
+  {
     h: "Storage and security",
     body: (
       <p>
