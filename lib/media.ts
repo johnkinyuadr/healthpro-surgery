@@ -3,6 +3,7 @@
 export type MediaItem = {
   platform: "youtube" | "instagram";
   id: string; // YouTube video ID, or Instagram reel shortcode
+  uploadDate: string; // date published, YYYY-MM-DD (required by Google for video results)
   title: string;
   outlet: string;
   programme?: string;
@@ -16,6 +17,7 @@ export const MEDIA: MediaItem[] = [
   {
     platform: "youtube",
     id: "psI5n2CEAkc",
+    uploadDate: "2026-10-14",
     title: "The Diabetic Foot: How to Prevent Amputation",
     outlet: "Al Haajar TV Kenya",
     programme: "Afya na Jamii (live) · with the Kenya Association of Muslim Physicians (KAMP)",
@@ -28,6 +30,7 @@ export const MEDIA: MediaItem[] = [
   {
     platform: "instagram",
     id: "Dbcq-78o2TW",
+    uploadDate: "2026-10-14",
     title: "Varicose Veins and Venous Insufficiency",
     outlet: "Instagram",
     summary:
