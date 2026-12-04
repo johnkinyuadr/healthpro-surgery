@@ -17,7 +17,7 @@ export const MEDIA: MediaItem[] = [
   {
     platform: "youtube",
     id: "psI5n2CEAkc",
-    uploadDate: "2026-10-14",
+    uploadDate: "2026-10-02",
     title: "The Diabetic Foot: How to Prevent Amputation",
     outlet: "Al Haajar TV Kenya",
     programme: "Afya na Jamii (live) · with the Kenya Association of Muslim Physicians (KAMP)",
