@@ -17,6 +17,7 @@ export default function MediaPage() {
     name: `${m.title} — ${m.outlet}`,
     description: m.summary,
     thumbnailUrl: `https://i.ytimg.com/vi/${m.id}/hqdefault.jpg`,
+    uploadDate: `${m.uploadDate}T00:00:00+03:00`,
     embedUrl: `https://www.youtube-nocookie.com/embed/${m.id}`,
     contentUrl: mediaUrl(m),
   }));
