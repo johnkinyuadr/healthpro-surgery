@@ -29,6 +29,8 @@ export default function EnquiryTracking() {
     const onSubmit = (e: SubmitEvent) => {
       const form = e.target as HTMLFormElement | null;
       if (!form) return;
+      // The website chat assistant is not an enquiry form; it reports its own event.
+      if (form.classList.contains("chatForm")) return;
       const service = (form.querySelector('input[name="service"]') as HTMLInputElement | null)?.value;
       send("generate_lead", { form_type: service ?? "Contact / appointment request" });
     };
