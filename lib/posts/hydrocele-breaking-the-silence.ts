@@ -16,7 +16,7 @@ const post: Post = {
   },
   body: `He sits at the back of the clinic, waiting until the room is empty. When his turn comes, he speaks quietly and looks at the floor. "Daktari, there is a problem down there." For many men, it has taken five, ten, sometimes twenty years to say those words.
 
-Along the Kenyan coast, this scene is familiar. The problem is very often a **hydrocele**, known in Kiswahili as **busha** or **mabusha**. It is one of the most common surgical conditions in coastal communities, and one of the least talked about.
+Along the Kenyan coast, this scene is familiar. The problem is very often a **hydrocele**, known in Kiswahili as **mabusha** (kujaa maji kwenye mapumbu). It is one of the most common surgical conditions in coastal communities, and one of the least talked about.
 
 This article is for every man who has been quietly living with a swelling, and for every wife, son, daughter or friend who has noticed and did not know what to say.
 
