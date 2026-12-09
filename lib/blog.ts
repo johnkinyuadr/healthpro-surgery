@@ -1,4 +1,5 @@
 import type { Post } from "./posts/types";
+import hydrocele from "./posts/hydrocele-breaking-the-silence";
 import kenyaMalawi from "./posts/kenya-and-malawi-surgery";
 import weightLossOptions from "./posts/weight-loss-options";
 import mensHealth from "./posts/mens-health-why-men-wait";
@@ -23,6 +24,7 @@ export type { Post };
 
 // Order shown on the blog page (newest / featured first).
 export const POSTS: Post[] = [
+  hydrocele,
   kenyaMalawi,
   weightLossOptions,
   mensHealth,
