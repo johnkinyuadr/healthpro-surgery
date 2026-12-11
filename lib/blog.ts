@@ -1,4 +1,5 @@
 import type { Post } from "./posts/types";
+import sunKing from "./posts/the-sun-kings-secret";
 import hydrocele from "./posts/hydrocele-breaking-the-silence";
 import mabusha from "./posts/mabusha-tuvunje-ukimya";
 import kenyaMalawi from "./posts/kenya-and-malawi-surgery";
@@ -25,6 +26,7 @@ export type { Post };
 
 // Order shown on the blog page (newest / featured first).
 export const POSTS: Post[] = [
+  sunKing,
   hydrocele,
   mabusha,
   kenyaMalawi,
