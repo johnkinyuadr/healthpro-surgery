@@ -1,11 +1,23 @@
 import React from "react";
 
 // Renders the simple article format used in lib/posts (see lib/posts/types.ts).
+// Inline formatting: **bold**, *italic* and [link text](/path or https://...)
 function inline(text: string) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
-  return parts.map((part, i) =>
-    part.startsWith("**") && part.endsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part
-  );
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return parts.map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+    const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (link) {
+      const external = /^https?:/.test(link[2]);
+      return (
+        <a key={i} href={link[2]} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>
+          {link[1]}
+        </a>
+      );
+    }
+    if (part.length > 2 && part.startsWith("*") && part.endsWith("*")) return <em key={i}>{part.slice(1, -1)}</em>;
+    return part;
+  });
 }
 
 export default function PostBody({ body }: { body: string }) {
